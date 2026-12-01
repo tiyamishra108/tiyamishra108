@@ -6,7 +6,7 @@
 
 </div>
 
----
+<br>
 
 ### 🌌 Who Am I?
 
@@ -20,25 +20,17 @@
 ✦ Status      :  Open to collabs, internships & open source
 ```
 
----
+<br>
 
-<div align="center">
-
-## A mind that builds
-
-*Curiosity is my starting point. Engineering is my language.*
-
-</div>
-
-I’m a **B.Tech Computer Science student specializing in Artificial Intelligence and Machine Learning**. I enjoy the space where intelligent systems, computational thinking and software engineering meet, and I care more about understanding fundamentals than collecting technologies.
+<img src="assets/sec_about.svg" width="100%" alt="A mind that builds"/>
 
 <br>
+
+I’m a **B.Tech Computer Science student specializing in Artificial Intelligence and Machine Learning**. I enjoy the space where intelligent systems, computational thinking and software engineering meet, and I care more about understanding fundamentals than collecting technologies.
 
 <table width="100%">
 <tr>
 <td width="50%" valign="top">
-
-<img width="100%" height="3" src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:8B5CF6,100:06B6D4"/>
 
 #### Areas of interest
 
@@ -51,8 +43,6 @@ I’m a **B.Tech Computer Science student specializing in Artificial Intelligenc
 
 </td>
 <td width="50%" valign="top">
-
-<img width="100%" height="3" src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:06B6D4,100:8B5CF6"/>
 
 #### My approach
 
@@ -69,11 +59,7 @@ I’m a **B.Tech Computer Science student specializing in Artificial Intelligenc
 
 <br>
 
-<div align="center">
-
-## The foundation
-
-</div>
+<img src="assets/sec_foundation.svg" width="100%" alt="The foundation"/>
 
 ```python
 class Foundation:
@@ -96,57 +82,20 @@ class Foundation:
 
 <br>
 
-<div align="center">
-
-## Selected work
-
-*Every project is a chance to understand, experiment and create.*
-
-</div>
-
-<table width="100%">
-<tr>
-<td width="50%" valign="top">
-
-<img width="100%" height="3" src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:8B5CF6,100:A78BFA"/>
-
-### MediQueue
-<sub>Healthcare technology</sub>
-
-A hospital queue management system that simplifies appointment booking, token generation and patient queue tracking.
-
-<img src="https://img.shields.io/badge/React-1A1527?style=flat-square&logo=react&logoColor=22D3EE"/>
-<img src="https://img.shields.io/badge/Node.js-1A1527?style=flat-square&logo=nodedotjs&logoColor=A78BFA"/>
-<img src="https://img.shields.io/badge/Express-1A1527?style=flat-square&logo=express&logoColor=white"/>
-<img src="https://img.shields.io/badge/PostgreSQL-1A1527?style=flat-square&logo=postgresql&logoColor=22D3EE"/>
-
-<sub>**Role:** frontend and backend development</sub>
-
-</td>
-<td width="50%" valign="top">
-
-<img width="100%" height="3" src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:06B6D4,100:22D3EE"/>
-
-### Eventora
-<sub>Event management</sub>
-
-An application exploring event management through digital experiences and user-focused design.
-
-<img src="https://img.shields.io/badge/Development-0F1E27?style=flat-square&color=06B6D4"/>
-<img src="https://img.shields.io/badge/UI/UX-0F1E27?style=flat-square&color=06B6D4"/>
-<img src="https://img.shields.io/badge/Creativity-0F1E27?style=flat-square&color=06B6D4"/>
-
-<sub>**Direction:** practical digital experiences</sub>
-
-</td>
-</tr>
-</table>
+<img src="assets/sec_work.svg" width="100%" alt="Selected work"/>
 
 <br>
 
 <div align="center">
+<a href="https://github.com/tiyamishra108/MediQueue"><img src="assets/card_mediqueue.svg" width="49%" alt="MediQueue"/></a>
+<a href="https://github.com/tiyamishra108/Eventora"><img src="assets/card_eventora.svg" width="49%" alt="Eventora"/></a>
+</div>
 
-## Technologies & tools
+<br>
+
+<img src="assets/sec_tools.svg" width="100%" alt="Technologies and tools"/>
+
+<div align="center">
 
 <br>
 
@@ -162,17 +111,11 @@ An application exploring event management through digital experiences and user-f
 
 <br>
 
-<div align="center">
-
-## Always evolving
-
-</div>
+<img src="assets/sec_evolving.svg" width="100%" alt="Always evolving"/>
 
 <table width="100%">
 <tr>
 <td width="50%" valign="top">
-
-<img width="100%" height="3" src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:8B5CF6,100:06B6D4"/>
 
 #### Currently exploring
 
@@ -185,8 +128,6 @@ An application exploring event management through digital experiences and user-f
 
 </td>
 <td width="50%" valign="top">
-
-<img width="100%" height="3" src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:06B6D4,100:8B5CF6"/>
 
 #### Long-term direction
 
@@ -201,21 +142,11 @@ An application exploring event management through digital experiences and user-f
 </tr>
 </table>
 
-<div align="center">
-
 <br>
 
-**Learn deeply. Think critically. Build meaningfully.**
-
-</div>
-
-<br>
+<img src="assets/sec_connect.svg" width="100%" alt="Let's connect"/>
 
 <div align="center">
-
-## Let’s connect
-
-Open to conversations, fresh perspectives and collaboration.
 
 <br>
 
@@ -224,6 +155,6 @@ Open to conversations, fresh perspectives and collaboration.
 
 <br><br>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D0D12,55:241B3D,100:0B2433&height=110&section=footer"/>
+<img src="assets/footer.svg" width="100%" alt="Tiya Mishra"/>
 
 </div>
