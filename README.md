@@ -21,8 +21,8 @@ I enjoy exploring new technologies, solving computational problems and turning i
 
 <img src="./assets/id-card.svg" width="100%" alt="Tiya Mishra, B.Tech CSE (AI and ML), K.R. Mangalam University"/>
 
-<a href="https://github.com/tiyamishra108"><img src="https://img.shields.io/badge/GitHub-181B22?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
-<a href="https://www.linkedin.com/in/tiya-mishra-564536391/"><img src="https://img.shields.io/badge/LinkedIn-181B22?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="https://github.com/tiyamishra108"><img src="https://img.shields.io/badge/GitHub-2B2D31?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
+<a href="https://www.linkedin.com/in/tiya-mishra-564536391/"><img src="https://img.shields.io/badge/LinkedIn-2B2D31?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 
 </td>
 </tr>
@@ -43,48 +43,9 @@ I enjoy exploring new technologies, solving computational problems and turning i
 
 ## Selected Projects
 
-<table>
-<tr>
-<td width="50%" valign="top">
+<a href="https://github.com/tiyamishra108/SocialSync"><img src="./assets/socialsync-card.svg" width="100%" alt="SocialSync MediQueue: hospital appointment and queue platform"/></a>
 
-<img src="https://raw.githubusercontent.com/tiyamishra108/tiyamishra108/main/assets/socialsync-cover.png" width="100%" alt="SocialSync MediQueue cover"/>
-
-### SocialSync — MediQueue
-
-A hospital appointment and digital queue management platform.
-
-- Doctor appointment booking
-- Digital token generation
-- Live queue tracking
-- Emergency prioritisation
-- Admin dashboard
-
-`React` `Node.js` `Express` `PostgreSQL`
-
-[**View repository ↗**](https://github.com/tiyamishra108/SocialSync)
-
-</td>
-<td width="50%" valign="top">
-
-<img src="https://raw.githubusercontent.com/tiyamishra108/tiyamishra108/main/assets/showsha-cover.png" width="100%" alt="ShowSha cover"/>
-
-### ShowSha
-
-An entertainment and ticket booking platform for discovering movies and events.
-
-- Movie and event discovery
-- Online ticket booking
-- Seat reservation
-- Location-based exploration
-- Interactive interface
-
-`Web Development` `Database Systems`
-
-[**View repository ↗**](https://github.com/tiyamishra108/ShowSha)
-
-</td>
-</tr>
-</table>
+<a href="https://github.com/tiyamishra108/ShowSha"><img src="./assets/showsha-card.svg" width="100%" alt="ShowSha: entertainment and ticket booking platform"/></a>
 
 <div align="center">
 
@@ -100,7 +61,7 @@ An entertainment and ticket booking platform for discovering movies and events.
 
 <br><br>
 
-<a href="https://www.linkedin.com/in/tiya-mishra-564536391/"><img src="https://img.shields.io/badge/LinkedIn-181B22?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<a href="mailto:Tiyamishra2007@gmail.com"><img src="https://img.shields.io/badge/Email-181B22?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
+<a href="https://www.linkedin.com/in/tiya-mishra-564536391/"><img src="https://img.shields.io/badge/LinkedIn-2B2D31?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="mailto:Tiyamishra2007@gmail.com"><img src="https://img.shields.io/badge/Email-2B2D31?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
 
 </div>
