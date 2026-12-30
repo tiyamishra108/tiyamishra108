@@ -77,15 +77,4 @@ Python · NumPy · Pandas<br>Machine Learning Fundamentals
 
 </div>
 
----
 
-<div align="center">
-
-<sub>Building · Learning · Evolving</sub>
-
-<br><br>
-
-<a href="https://www.linkedin.com/in/tiya-mishra-564536391/"><img src="https://img.shields.io/badge/LinkedIn-2B2D31?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<a href="mailto:Tiyamishra2007@gmail.com"><img src="https://img.shields.io/badge/Email-2B2D31?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
-
-</div>
