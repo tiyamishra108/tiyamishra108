@@ -86,6 +86,12 @@ An entertainment and ticket booking platform for discovering movies and events.
 </tr>
 </table>
 
+<div align="center">
+
+<img src="./assets/next.svg" width="100%" alt="Exploring AI and Machine Learning, building full-stack applications, sharpening problem solving. Open to collaborating."/>
+
+</div>
+
 ---
 
 <div align="center">
