@@ -63,13 +63,11 @@ Python · NumPy · Pandas<br>Machine Learning Fundamentals
 </tr>
 </table>
 
-## GitHub Activity
+## Contribution Snake
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com?user=tiyamishra108&hide_border=true&background=1B1D21&ring=C9CCD2&fire=C9CCD2&currStreakLabel=FFFFFF&sideLabels=C9CCD2&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8B9099" width="55%" alt="GitHub contribution streak"/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=tiyamishra108&bg_color=1B1D21&color=C9CCD2&line=8B9099&point=FFFFFF&hide_border=true&area=true" width="80%" alt="GitHub contribution graph"/>
+<img src="https://raw.githubusercontent.com/tiyamishra108/tiyamishra108/output/snake.svg" width="100%" alt="Snake animation moving across my GitHub contribution graph"/>
 
 </div>
 
