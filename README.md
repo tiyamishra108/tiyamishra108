@@ -63,7 +63,6 @@ Python · NumPy · Pandas<br>Machine Learning Fundamentals
 </tr>
 </table>
 
-## Contribution Snake
 
 <div align="center">
 
