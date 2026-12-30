@@ -1,18 +1,100 @@
-# 💫 About Me:
-🎓 B.Tech CSE (AI & ML) Student<br>💻 Passionate about Intelligent Systems & Clean Code<br>🚀 Building projects while mastering fundamentals<br><br>I'm a B.Tech Computer Science student specializing in Artificial Intelligence and Machine Learning. I focus on strengthening my core foundations in Data Structures, Algorithms, and problem-solving while building practical projects that blend logic with creativity.<br><br>🧠 Currently Exploring<br><br>Machine Learning fundamentals<br><br>Python for data-driven applications<br><br>Frontend development with clean UI/UX<br><br>Git, GitHub & collaborative workflows<br><br>📌 Goals<br><br>Build impactful AI-based mini projects<br><br>Contribute to open-source<br><br>Develop scalable and structured code habits<br><br>Grow into a strong AI/ML engineer<br><br>I believe in learning deeply, building consistently, and improving 1% every day
+<table>
+<tr>
+<td width="62%" valign="top">
 
+<sub>PORTFOLIO / 2026 — 2027</sub>
 
-## 🌐 Socials:
-[![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:tiyamishra2007@gmail.com) 
+# Building at the intersection of code & intelligence.
 
-# 💻 Tech Stack:
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=flat&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=flat&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=flat&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=flat&logo=python&logoColor=ffdd54) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=flat&logo=express&logoColor=%2361DAFB) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=flat&logo=node.js&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=flat&logo=figma&logoColor=white) ![Framer](https://img.shields.io/badge/Framer-black?style=flat&logo=framer&logoColor=blue) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=flat&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=flat&logo=pandas&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=flat&logo=Matplotlib&logoColor=black) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=flat&logo=github&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=tiyamishra108&theme=dracula&hide_border=true&include_all_commits=true&count_private=true)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=tiyamishra108&theme=dracula&hide_border=true)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=tiyamishra108&theme=dracula&hide_border=true&include_all_commits=true&count_private=true&layout=compact)
+Computer Science undergraduate specialising in Artificial Intelligence and Machine Learning, interested in software engineering, intelligent systems and developing practical technology solutions.
+
+## About Me
+
+I enjoy exploring new technologies, solving computational problems and turning ideas into functional applications.
+
+- **Intelligence:** exploring AI, machine learning and data-driven technologies
+- **Development:** building database-driven applications and exploring full-stack development
+- **Engineering:** strengthening programming fundamentals, algorithms and problem solving
+
+</td>
+<td width="38%" valign="top" align="center">
+
+<img src="./assets/id-card.svg" width="100%" alt="Tiya Mishra, B.Tech CSE (AI and ML), K.R. Mangalam University"/>
+
+<a href="https://github.com/tiyamishra108"><img src="https://img.shields.io/badge/GitHub-181B22?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
+<a href="https://www.linkedin.com/in/tiya-mishra-564536391/"><img src="https://img.shields.io/badge/LinkedIn-181B22?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+
+</td>
+</tr>
+</table>
 
 ---
-[![](https://visitcount.itsvg.in/api?id=tiyamishra108&icon=5&color=5)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## Technical Skills
+
+| Area | Technologies |
+| :--- | :--- |
+| **Languages** | <img src="https://skillicons.dev/icons?i=python,c,cpp,java,js&theme=dark" height="32" alt="Python, C, C++, Java, JavaScript"/> |
+| **Frontend** | <img src="https://skillicons.dev/icons?i=html,css,react&theme=dark" height="32" alt="HTML, CSS, React"/> |
+| **Backend** | <img src="https://skillicons.dev/icons?i=nodejs,express&theme=dark" height="32" alt="Node.js, Express"/> |
+| **Databases** | <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb&theme=dark" height="32" alt="PostgreSQL, MySQL, MongoDB"/> |
+| **AI / ML & Data** | Python · NumPy · Pandas · Machine Learning Fundamentals |
+| **Tools** | <img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark" height="32" alt="Git, GitHub, VS Code"/> |
+
+## Selected Projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<img src="https://raw.githubusercontent.com/tiyamishra108/tiyamishra108/main/assets/socialsync-cover.png" width="100%" alt="SocialSync MediQueue cover"/>
+
+### SocialSync — MediQueue
+
+A hospital appointment and digital queue management platform.
+
+- Doctor appointment booking
+- Digital token generation
+- Live queue tracking
+- Emergency prioritisation
+- Admin dashboard
+
+`React` `Node.js` `Express` `PostgreSQL`
+
+[**View repository ↗**](https://github.com/tiyamishra108/SocialSync)
+
+</td>
+<td width="50%" valign="top">
+
+<img src="https://raw.githubusercontent.com/tiyamishra108/tiyamishra108/main/assets/showsha-cover.png" width="100%" alt="ShowSha cover"/>
+
+### ShowSha
+
+An entertainment and ticket booking platform for discovering movies and events.
+
+- Movie and event discovery
+- Online ticket booking
+- Seat reservation
+- Location-based exploration
+- Interactive interface
+
+`Web Development` `Database Systems`
+
+[**View repository ↗**](https://github.com/tiyamishra108/ShowSha)
+
+</td>
+</tr>
+</table>
+
+---
+
+<div align="center">
+
+<sub>Building · Learning · Evolving</sub>
+
+<br><br>
+
+<a href="https://www.linkedin.com/in/tiya-mishra-564536391/"><img src="https://img.shields.io/badge/LinkedIn-181B22?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="mailto:Tiyamishra2007@gmail.com"><img src="https://img.shields.io/badge/Email-181B22?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
+
+</div>
